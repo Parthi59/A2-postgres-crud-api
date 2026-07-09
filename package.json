@@ -1,0 +1,13 @@
+{
+  "name": "first-api-endpoint",
+  "version": "1.0.0",
+  "description": "Smallest possible backend with two JSON endpoints",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:advanced": "node server-advanced.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
