@@ -1,13 +1,16 @@
 {
   "name": "first-api-endpoint",
-  "version": "1.0.0",
-  "description": "Smallest possible backend with two JSON endpoints",
-  "main": "server.js",
+  "version": "2.0.0",
+  "description": "API with swappable storage: in-memory or Postgres, same service/routes",
+  "main": "src/server.js",
   "scripts": {
     "start": "node server.js",
-    "start:advanced": "node server-advanced.js"
+    "start:advanced": "node server-advanced.js",
+    "start:layered": "node src/server.js"
   },
   "dependencies": {
-    "express": "^4.19.2"
+    "express": "^4.19.2",
+    "pg": "^8.12.0",
+    "dotenv": "^16.4.5"
   }
 }
